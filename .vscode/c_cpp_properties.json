@@ -1,0 +1,23 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${workspaceFolder}/.vscode/browse.vc.db",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/opt/ros/humble/include/**",
+        "/home/wequra/sekuro/SEKURO_25_Tugas_1/src/robot/include/**",
+        "/home/wequra/sekuro/SEKURO_25_Tugas_1/src/ros_soal_1/src/robot/include/**",
+        "/home/wequra/sekuro/karol_ws/karol_ws/src/karol_package/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ros2",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++17"
+    }
+  ],
+  "version": 4
+}
